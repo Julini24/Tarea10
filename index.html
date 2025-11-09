@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid 1</title>
+    <link rel="shortcut icon" href="img/oso.jpg" type="image/x-icon">
+    <style>
+        /* Reinicio general */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            height: 100vh;
+            width: 100vw;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: white;
+        }
+
+        h3 {
+            margin: 20px;
+            align-self: flex-start;
+            font-size: 28px;
+            font-weight: bold;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        /* Contenedor principal del grid */
+        #container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(3, 1fr);
+            gap: 10px;
+            width: 90vw;
+            height: 75vh;
+            border: 2px solid black;
+            padding: 10px;
+            background-color: white;
+            margin-top: 70px; /* 🔹 Espacio desde el título hacia abajo */
+        }
+
+        /* Estilo base de las cajas */
+        .caja {
+            border: 1px solid black;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        /* Posiciones y colores de cada caja */
+        .uno {
+            grid-row: 1 / 4;
+            grid-column: 1 / 2;
+            background-color: green;
+        }
+
+        .dos {
+            grid-row: 1 / 2;
+            grid-column: 2 / 4;
+            background-color: green;
+        }
+
+        .tres {
+            grid-row: 1 / 2;
+            grid-column: 4 / 5;
+            background-color: red;
+        }
+
+        .cuatro {
+            grid-row: 2 / 4;
+            grid-column: 4 / 5;
+            background-color: green;
+        }
+
+        .cinco {
+            grid-row: 2 / 3;
+            grid-column: 2 / 3;
+            background-color: orange;
+        }
+
+        .siete {
+            grid-row: 2 / 3;
+            grid-column: 3 / 4;
+            background-color: red;
+        }
+
+        .ocho {
+            grid-row: 3 / 4;
+            grid-column: 2 / 3;
+            background-color: red;
+        }
+
+        .seis {
+            grid-row: 3 / 4;
+            grid-column: 3 / 4;
+            background-color: orange;
+        }
+    </style>
+</head>
+
+<body>
+    <h3>Grid 1</h3>
+    <div id="container">
+        <div class="caja uno">UNO</div>
+        <div class="caja dos">DOS</div>
+        <div class="caja tres">TRES</div>
+        <div class="caja cuatro">CUATRO</div>
+        <div class="caja cinco">CINCO</div>
+        <div class="caja seis">SEIS</div>
+        <div class="caja siete">SIETE</div>
+        <div class="caja ocho">OCHO</div>
+    </div>
+</body>
+
+</html>
